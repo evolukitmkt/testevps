@@ -1,0 +1,139 @@
+ 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hermes - Teste de Deploy</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 24px;
+        }
+
+        .container {
+            max-width: 650px;
+            width: 100%;
+            background: #1e293b;
+            padding: 45px;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid #334155;
+        }
+
+        .status {
+            display: inline-block;
+            background: #064e3b;
+            color: #6ee7b7;
+            padding: 10px 20px;
+            border-radius: 30px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            color: #94a3b8;
+            line-height: 1.7;
+            margin-bottom: 25px;
+        }
+
+        .info {
+            text-align: left;
+            background: #0f172a;
+            padding: 20px;
+            border-radius: 12px;
+            line-height: 2;
+        }
+
+        .info strong {
+            color: #38bdf8;
+        }
+
+        button {
+            margin-top: 25px;
+            padding: 14px 28px;
+            background: #10b981;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #059669;
+        }
+
+        #resultado {
+            margin-top: 20px;
+            color: #6ee7b7;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #64748b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <div class="status">● Sistema operacional</div>
+
+        <h1>Hermes Agent</h1>
+
+        <p>
+            Página de teste de implantação autônoma
+            através do Easypanel Manager.
+        </p>
+
+        <div class="info">
+            <div><strong>Servidor:</strong> KVM 4</div>
+            <div><strong>Infraestrutura:</strong> Hostinger</div>
+            <div><strong>Gerenciamento:</strong> Easypanel</div>
+            <div><strong>Aplicação:</strong> Teste Hermes</div>
+            <div><strong>Versão:</strong> 1.0.0</div>
+        </div>
+
+        <button onclick="testar()">
+            Testar funcionamento
+        </button>
+
+        <div id="resultado"></div>
+
+        <footer>
+            Evolukit MKT | Infraestrutura e Automações
+        </footer>
+
+    </main>
+
+    <script>
+        function testar() {
+            document.getElementById("resultado").textContent =
+                "✓ JavaScript funcionando! " +
+                new Date().toLocaleString("pt-BR");
+        }
+    </script>
+
+</body>
+</html>
